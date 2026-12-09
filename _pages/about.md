@@ -24,8 +24,10 @@ Email: [wanboyan@zju.edu.cn](mailto:wanboyan@zju.edu.cn) · GitHub: [fushan-emd]
 
 <div class="news-list">
 <ul>
+  <li>📄 Our <a href="#hvwrky33-paper">HvWRKY33 paper</a> is in production at <em>Plant, Cell &amp; Environment</em>.</li>
   <li><em>Aug. 2026</em>: Began my Ph.D. studies in the College of Life Sciences at Zhejiang University under the supervision of Prof. Ming Chen.</li>
   <li><em>Aug. 2026</em>: 🏆 Received a Gold Award at the 15th Challenge Cup China College Students' Entrepreneurship Competition.</li>
+  <li><em>Jul. 28, 2026</em>: The Chinese invention patent application on HvWRKY33 and plant salt tolerance was published (<a href="#patents">CN 122465945 A</a>).</li>
   <li><em>Oct. 28, 2025</em>: 📄 Our paper, <a href="https://doi.org/10.1111/tpj.70535"><strong>A transcription factor HvCBP60-8 confers salt tolerance in barley</strong></a>, was published in <em>The Plant Journal</em>.</li>
   <li><em>Oct. 2025</em>: 🏆 Received a Gold Award at the China International College Students' Innovation Competition.</li>
   <li><em>Jul. 10, 2025</em>: 📄 Our paper, <a href="https://doi.org/10.3389/fpls.2025.1574097"><strong>The potential functions of HvDJ genes in regulating salt tolerance in barley</strong></a>, was published in <em>Frontiers in Plant Science</em>.</li>
@@ -84,7 +86,13 @@ Email: [wanboyan@zju.edu.cn](mailto:wanboyan@zju.edu.cn) · GitHub: [fushan-emd]
 
 1. **The potential functions of HvDJ genes in regulating salt tolerance in barley.** *Frontiers in Plant Science*, published July 10, 2025. Co-author. [DOI](https://doi.org/10.3389/fpls.2025.1574097)
 2. **A transcription factor HvCBP60-8 confers salt tolerance in barley.** *The Plant Journal*, published online October 28, 2025. Co-author. [DOI](https://doi.org/10.1111/tpj.70535)
-3. **HvWRKY33 negatively regulates barley salt tolerance by interacting with HvFAR5 and HvAATP1.** Manuscript in preparation.
+3. <span id="hvwrky33-paper" class="anchor"></span>**HvWRKY33 Negatively Regulates Salt Tolerance in Barley by Modulating the Expressions of *HvFAR5* and *HvAATP1*.** *Plant, Cell & Environment*. In production. DOI: `10.1111/pce.71122`.
+
+<span class="anchor" id="patents"></span>
+
+# Patents
+
+- **Use of the Barley *HvWRKY33* Gene in Regulating Plant Salt Tolerance.** Chinese invention patent application **CN 122465945 A**, published July 28, 2026. Applicant: Zhejiang University. Co-inventor.
 
 <span class="anchor" id="honors-and-awards"></span>
 
