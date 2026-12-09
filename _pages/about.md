@@ -24,9 +24,9 @@ Email: [wanboyan@zju.edu.cn](mailto:wanboyan@zju.edu.cn) · GitHub: [fushan-emd]
 
 <div class="news-list">
 <ul>
-  <li>📄 Our <a href="#hvwrky33-paper">HvWRKY33 paper</a> is in production at <em>Plant, Cell &amp; Environment</em>.</li>
+  <li>📄 Our paper, <a href="#hvwrky33-paper"><strong>HvWRKY33 Negatively Regulates Salt Tolerance in Barley by Modulating the Expressions of <em>HvFAR5</em> and <em>HvAATP1</em></strong></a>, is in production at <em>Plant, Cell &amp; Environment</em>.</li>
+  <li><em>Oct. 30–Nov. 2, 2026</em>: 🏆 Our project, <a href="https://mp.weixin.qq.com/s/2I5k8gqYiqQZYDay64gY-w"><strong>Xinmian Technology: Precision Cotton Breeding Chips to Revitalize China’s Cotton Seed Industry</strong></a>, won the <strong>Grand Prize in the main competition</strong> at the national finals of the 15th “Challenge Cup” Chinese College Students’ Entrepreneurship Plan Competition, sponsored by China Construction Bank.</li>
   <li><em>Aug. 2026</em>: Began my Ph.D. studies in the College of Life Sciences at Zhejiang University under the supervision of Prof. Ming Chen.</li>
-  <li><em>Aug. 2026</em>: 🏆 Received a Gold Award at the 15th Challenge Cup China College Students' Entrepreneurship Competition.</li>
   <li><em>Jul. 28, 2026</em>: The Chinese invention patent application on HvWRKY33 and plant salt tolerance was published (<a href="#patents">CN 122465945 A</a>).</li>
   <li><em>Oct. 28, 2025</em>: 📄 Our paper, <a href="https://doi.org/10.1111/tpj.70535"><strong>A transcription factor HvCBP60-8 confers salt tolerance in barley</strong></a>, was published in <em>The Plant Journal</em>.</li>
   <li><em>Oct. 2025</em>: 🏆 Received a Gold Award at the China International College Students' Innovation Competition.</li>
@@ -98,7 +98,7 @@ Email: [wanboyan@zju.edu.cn](mailto:wanboyan@zju.edu.cn) · GitHub: [fushan-emd]
 
 # 🎖️ Honors, Awards and Innovation Achievements
 
-- Gold Award, 15th Challenge Cup China College Students' Entrepreneurship Competition, *Aug. 2026*
+- **Grand Prize (Main Competition)**, national finals of the 15th “Challenge Cup” Chinese College Students’ Entrepreneurship Plan Competition, *Oct. 30–Nov. 2, 2026*. **Xinmian Technology: Precision Cotton Breeding Chips to Revitalize China’s Cotton Seed Industry**.
 - Gold Award, China International College Students' Innovation Competition, *Oct. 2025*
 - Yao Yusu and He Jianyun Scholarship, *Oct. 2025*
 - Gold Award, ABC Cup Zhejiang Provincial International College Students' Innovation Competition, *Jul. 2025*
