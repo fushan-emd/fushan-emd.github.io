@@ -1,0 +1,26 @@
+{% assign highlights = site.data.recent_highlights %}
+{% if highlights and highlights.size > 0 %}
+<div data-highlights role="region" aria-label="Recent activity photos">
+  <div class="highlights-viewport">
+    <div id="highlights-track" class="highlights-track">
+      {% for highlight in highlights %}
+      <figure{% unless forloop.first %} aria-hidden="true"{% endunless %}>
+        <img src="{{ highlight.image | relative_url | escape }}" alt="{{ highlight.alt | escape }}" decoding="async">
+        {% if highlight.caption %}<figcaption>{{ highlight.caption | escape }}</figcaption>{% endif %}
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+  {% if highlights.size > 1 %}
+  <div class="highlights-controls" hidden>
+    <button type="button" data-highlights-previous aria-controls="highlights-track">Previous</button>
+    <button type="button" data-highlights-next aria-controls="highlights-track">Next</button>
+    <button type="button" data-highlights-toggle aria-controls="highlights-track">Pause</button>
+    <span data-highlights-position></span>
+  </div>
+  <script src="{{ '/assets/js/recent-highlights.js' | relative_url }}" defer></script>
+  {% endif %}
+</div>
+{% else %}
+<p class="highlights-empty">Photos from recent activities will appear here.</p>
+{% endif %}

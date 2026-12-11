@@ -24,7 +24,7 @@ Email: [wanboyan@zju.edu.cn](mailto:wanboyan@zju.edu.cn) · GitHub: [fushan-emd]
 
 <div class="news-list">
 <ul>
-  <li>📄 Our paper, <a href="#hvwrky33-paper"><strong>HvWRKY33 Negatively Regulates Salt Tolerance in Barley by Modulating the Expressions of <em>HvFAR5</em> and <em>HvAATP1</em></strong></a>, is in production at <em>Plant, Cell &amp; Environment</em>.</li>
+  <li><em>Dec. 10, 2026</em>: 📄 Our paper, <a href="https://doi.org/10.1111/pce.71122"><strong>HvWRKY33 Negatively Regulates Salt Tolerance in Barley by Modulating the Expressions of <em>HvFAR5</em> and <em>HvAATP1</em></strong></a>, was published online in <em>Plant, Cell &amp; Environment</em>.</li>
   <li><em>Oct. 30–Nov. 2, 2026</em>: 🏆 Our project, <a href="https://mp.weixin.qq.com/s/2I5k8gqYiqQZYDay64gY-w"><strong>Xinmian Technology: Precision Cotton Breeding Chips to Revitalize China’s Cotton Seed Industry</strong></a>, won the <strong>Grand Prize in the main competition</strong> at the national finals of the 15th “Challenge Cup” Chinese College Students’ Entrepreneurship Plan Competition, sponsored by China Construction Bank.</li>
   <li><em>Aug. 2026</em>: Began my Ph.D. studies in the College of Life Sciences at Zhejiang University under the supervision of Prof. Ming Chen.</li>
   <li><em>Jul. 28, 2026</em>: The Chinese invention patent application on HvWRKY33 and plant salt tolerance was published (<a href="#patents">CN 122465945 A</a>).</li>
@@ -36,6 +36,12 @@ Email: [wanboyan@zju.edu.cn](mailto:wanboyan@zju.edu.cn) · GitHub: [fushan-emd]
   <li><em>Oct. 2024</em>: Received the Zhejiang Provincial Government Scholarship.</li>
 </ul>
 </div>
+
+<span class="anchor" id="recent-highlights"></span>
+
+# Recent Highlights
+
+{% include recent-highlights.html %}
 
 <span class="anchor" id="research-experience"></span>
 
@@ -86,7 +92,7 @@ Email: [wanboyan@zju.edu.cn](mailto:wanboyan@zju.edu.cn) · GitHub: [fushan-emd]
 
 1. **The potential functions of HvDJ genes in regulating salt tolerance in barley.** *Frontiers in Plant Science*, published July 10, 2025. Co-author. [DOI](https://doi.org/10.3389/fpls.2025.1574097)
 2. **A transcription factor HvCBP60-8 confers salt tolerance in barley.** *The Plant Journal*, published online October 28, 2025. Co-author. [DOI](https://doi.org/10.1111/tpj.70535)
-3. <span id="hvwrky33-paper" class="anchor"></span>**HvWRKY33 Negatively Regulates Salt Tolerance in Barley by Modulating the Expressions of *HvFAR5* and *HvAATP1*.** *Plant, Cell & Environment*. In production. DOI: `10.1111/pce.71122`.
+3. <span id="hvwrky33-paper" class="anchor"></span>**HvWRKY33 Negatively Regulates Salt Tolerance in Barley by Modulating the Expressions of *HvFAR5* and *HvAATP1*.** *Plant, Cell & Environment*, published online December 10, 2026. Co-author. [DOI](https://doi.org/10.1111/pce.71122)
 
 <span class="anchor" id="patents"></span>
 
@@ -129,6 +135,9 @@ I have participated in interdisciplinary innovation and entrepreneurship project
 
 Outside research, I enjoy running, photography, and exploring emerging technologies. These interests help me stay curious, observant, and open to ideas across disciplines.
 
+<p class="site-visitors">Site visitors: <span id="site_visitors" title="Estimated unique visitors">—</span></p>
+<script src="{{ '/assets/js/site-visitors.js' | relative_url }}" defer></script>
+
 <style>
 .author__avatar img {
   width: 75px;
@@ -142,6 +151,66 @@ Outside research, I enjoy running, photography, and exploring emerging technolog
   overflow-y: auto;
   background: #fff;
   padding-right: 12px;
+}
+.highlights-empty {
+  padding: 1.25rem;
+  border: 1px dashed #d6dce2;
+  border-radius: 6px;
+  color: #5a636d;
+}
+.highlights-viewport {
+  overflow: hidden;
+  border-radius: 6px;
+}
+.highlights-track {
+  display: flex;
+  align-items: flex-start;
+  transition: transform 400ms ease;
+}
+.highlights-track > figure {
+  flex: 0 0 100%;
+  min-width: 0;
+  margin: 0;
+}
+.highlights-track img {
+  display: block;
+  width: 100%;
+  margin: 0;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #f3f5f7;
+}
+.highlights-track figcaption {
+  width: 100%;
+  padding: .6rem .75rem;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.highlights-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .65rem;
+}
+.highlights-controls[hidden] {
+  display: none;
+}
+.highlights-controls button {
+  padding: .25rem .6rem;
+  border: 1px solid #d6dce2;
+  border-radius: 4px;
+  background: #fff;
+  color: #285774;
+  cursor: pointer;
+}
+.site-visitors {
+  margin-top: 2rem;
+  font-size: .85em;
+  color: #5a636d;
+}
+@media (prefers-reduced-motion: reduce) {
+  .highlights-track { transition: none; }
 }
 .experience-row {
   display: flex;
