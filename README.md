@@ -6,7 +6,7 @@ The site uses the open-source [AcadHomepage](https://github.com/RayeRen/acad-hom
 
 ## Recent Highlights
 
-Store photos in `images/highlights/` and replace the empty list in `_data/recent_highlights.yml` with entries in display order:
+Store photos in `images/highlights/` and add entries to `_data/recent_highlights.yml` in display order. Put the newest event first.
 
 ```yaml
 - image: /images/highlights/event.jpg
@@ -14,4 +14,4 @@ Store photos in `images/highlights/` and replace the empty list in `_data/recent
   caption: Event name and date
 ```
 
-The gallery starts rotating automatically once it has two or more photos. Visitors can pause it or browse with the Previous and Next controls.
+With two or more photos, the gallery advances every five seconds while in view. Visitors can pause, browse with Previous and Next, or open a photo to view it at a larger size.
