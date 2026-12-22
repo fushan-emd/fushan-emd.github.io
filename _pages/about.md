@@ -160,6 +160,9 @@ Outside research, I enjoy running, photography, and exploring emerging technolog
   background: #fff;
   padding-right: 12px;
 }
+@media (max-width: 360px) {
+  .news-list { max-height: 20rem; }
+}
 .news-list:has(details[open]) {
   max-height: min(70vh, 40rem);
 }
